@@ -1,2 +1,28 @@
-# olist-ecommerce-analysis
-SQL + Python analysis of e-commerce orders: RFM segmentation, cohorts, delivery impact on reviews
+# Olist E-commerce Analysis
+
+Анализ заказов бразильского маркетплейса Olist: сегментация клиентов (RFM), когортный анализ удержания и влияние доставки на оценки.
+
+## Бизнес-вопросы
+1. Какие сегменты клиентов приносят основную выручку?
+2. Как меняется удержание по когортам?
+3. Как задержка доставки влияет на отзывы?
+
+## Данные
+Датасет: Brazilian E-Commerce Public Dataset by Olist (Kaggle). ~100 тыс. заказов, 2016–2018.
+Файлы не хранятся в репозитории: скачать с Kaggle и положить в `data/`.
+
+## Инструменты
+SQL (SQLite/PostgreSQL), Python (pandas, matplotlib), Jupyter
+
+## Ключевые выводы
+(будет заполнено после анализа)
+
+## Структура репозитория
+- `sql/`: запросы
+- `notebooks/`: анализ в Jupyter
+- `images/`: графики
+
+## Как воспроизвести
+1. Скачать данные с Kaggle в `data/`
+2. `pip install -r requirements.txt`
+3. Запустить ноутбуки по порядку
